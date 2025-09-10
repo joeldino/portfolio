@@ -1,0 +1,88 @@
+#competences{
+        
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        
+        gap: 20px;
+        
+        position: center;
+        
+    }
+    li{
+         list-style: none;
+        justify-content: space-between
+        ;
+    }
+    .struc{
+        text-align: right;
+        display: flex;
+        align-items: center;
+         justify-content: space-between;
+         background-color: navajowhite;
+    }
+    
+#competences,h2{
+    text-align: center;
+
+}
+
+#accueil{
+     
+}
+#papa{
+    display: flex;
+    
+    
+    background-position: 0%;
+    gap: 20%;
+}
+nav{
+    text-align: center;
+}
+.photo{
+  width: 150px;
+   border-radius: 50%;
+   object-fit: cover;
+margin-bottom: 20px;
+margin-top: 40px;
+
+
+   
+
+}
+#formulaire,h3{
+        text-align: left;
+}
+.icon {
+
+    display: flex;
+}
+#Hobbies,h2{
+    text-align: center;
+    
+}
+#ActivitesSportives,h3{
+    text-align: center;
+    
+}
+.heade{
+    background-color:cornflowerblue;
+}
+.logo{
+    gap: 20px;
+    margin-top: 40px;
+    display:flex;
+    justify-content: center;
+   
+}
+footer{
+    background-color:red;
+    
+}
+#pfooter-id{
+color: rgb(10, 10, 10);
+    text-align:center;
+    transition: color 2s;
+}
+#pfooter-id:hover{
+    color: blue;
+}
